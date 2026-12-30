@@ -32,6 +32,12 @@ export const friendLinkSections: FriendLinkSection[] = [
 				avatar: "https://mc.mimeng.top/_astro/avatar.C0sWSkbw_Z2aF073.avif",
 				desc: "Eagerly Anticipating Our Reunion",
 			},
+			{
+				title: "李哲",
+				url: "https://www.lizhe.work/",
+				avatar: "https://www.lizhe.work/assets/hero-lizhe-cutout-opt.webp",
+				desc: "中文 AI 搜索、生成式引擎优化与 AI 营销实践",
+			},
 		],
 	},
 	// {
