@@ -38,6 +38,12 @@ export const friendLinkSections: FriendLinkSection[] = [
 				avatar: "https://www.lizhe.work/assets/hero-lizhe-cutout-opt.webp",
 				desc: "中文 AI 搜索、生成式引擎优化与 AI 营销实践",
 			},
+			{
+				title: "航栈",
+				url: "https://www.vipbic.com/",
+				avatar: "https://www.vipbic.com/brand/hangzhan-symbol.svg",
+				desc: "分享前端工程、AI 编程和独立开发实践，整理实用工具。",
+			},
 		],
 	},
 	// {
